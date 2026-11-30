@@ -1,0 +1,15 @@
+torch
+transformers
+jiwer
+opencv-python
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+soundfile
+tqdm
+requests
+nbformat
+openpyxl
